@@ -134,7 +134,7 @@ export const projects: Project[] = [
     name: "Innovision",
     kind: "club",
     summary: "The site for Innovision 2026, NIT Rourkela’s annual tech fest",
-    desc: "Visitors scroll through four worlds of events, then find the schedule, a 3D photo gallery, merch and Google sign-in to register. The organisers run it all from an admin dashboard built into the site. Built by OpenCode and DSC NIT Rourkela.",
+    desc: "Visitors scroll through four worlds of events, then find the schedule, a 3D photo gallery, merch and Google sign-in to register. The organisers run it all from an admin dashboard built into the site. I mentored the student team from OpenCode and DSC NIT Rourkela that built it.",
     stack: ["Next.js", "TypeScript", "GSAP", "Supabase", "ImageKit", "Vercel"],
     links: [
       { label: "Live site", href: "https://www.innonitrkl.com/" },
