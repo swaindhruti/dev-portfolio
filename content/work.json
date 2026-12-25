@@ -1,8 +1,8 @@
 {
   "projects": [
     {
-      "id": "work-neuraos",
-      "name": "neuraos",
+      "id": "work-medeula",
+      "name": "medeula",
       "year": "2026",
       "kind": "work",
       "summary": "Agentic RAG chat for clinical teams.",
