@@ -18,7 +18,7 @@ Project pictures live on ImageKit. Give a changed picture a new file name, so no
 
 - `public/og.jpg` (1200x630) is the card shown when a link is shared. When it changes, raise `?v=` in `lib/og.tsx`.
 - Titles, descriptions and canonical addresses come from `pageMeta` in `lib/seo.ts`.
-- Set `NEXT_PUBLIC_SITE_URL` if the site is not served from `https://dhrutinandan.space`.
+- Set `NEXT_PUBLIC_SITE_URL` if the site is not served from `https://www.dhrutinandan.space`.
 - Set `GOOGLE_SITE_VERIFICATION` to verify the site in Google Search Console, then submit `/sitemap.xml` there.
 
 ## Develop

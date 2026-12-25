@@ -2,9 +2,8 @@ export const site = {
   name: "Dhrutinandan Swain",
   shortName: "dhruti",
   domain: "dhrutinandan.space",
-  url: (
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://dhrutinandan.space"
-  ).replace(/\/$/, ""),
+  /** With www: the host forwards the bare domain there, and link previews should not depend on a forward. */
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.dhrutinandan.space").replace(/\/$/, ""),
   /** Shown on the home screen. */
   role: "Backend & AI engineer",
   /** Used in page titles, link previews and structured data. */
